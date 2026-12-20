@@ -2,7 +2,7 @@
 
 A tiny [NanoApps](https://github.com/nfzerox/NanoApps) app for the iPod nano 7th generation that makes Bluetooth sound noticeably better on earbuds like the Samsung Galaxy Buds 2 Pro.
 
-![Home screen](docs/home-screen.jpg) ![App screen](docs/app-screen.jpg)
+![Home screen](home-screen.jpg) ![App screen](app-screen.jpg)
 
 ## What it does
 
