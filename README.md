@@ -25,11 +25,12 @@ Before writing, the app checks that the 8 bytes `88 42 00 d9 08 46 d0 70` at `0x
 
 ## Install
 
-1. Connect the nano to your computer in disk mode or with disk usage enabled.
-2. Copy `release/NanoBitpool.nanoapp` into the `Apps` folder of the nano.
-3. Eject the nano. **NanoBitpool** appears on the home screen.
+1. Download `NanoBitpool.nanoapp.zip` from this repo (or from the Releases page) and unzip it.
+2. Connect the nano to your computer in disk mode or with disk usage enabled.
+3. Copy the `NanoBitpool.nanoapp` folder into the `Apps` folder of the nano.
+4. Eject the nano. **NanoBitpool** appears on the home screen.
 
-Or build it yourself: copy `src/` to `NanoApps/apps/nanobitpool/` and run `./start install nanobitpool`.
+Or build it yourself: copy `nanobitpool.c`, `Makefile` and `Info.plist` into `NanoApps/apps/nanobitpool/` and run `./start install nanobitpool`.
 
 ## Use
 
